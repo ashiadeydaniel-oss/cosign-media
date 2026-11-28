@@ -1,0 +1,29 @@
+{
+  "store_slug": "rush-line-collections",
+  "defaults": {
+    "sizes": [],
+    "stock": 2,
+    "condition": "new"
+  },
+  "products": [
+    {
+      "key": "ruffle-trim-denim-button-front-dress",
+      "name": "Ruffle Trim Denim Button-Front Dress",
+      "category": "Women's Clothing > Dresses",
+      "price": "250.00",
+      "colour": "Denim Blue",
+      "description": "A mid-wash denim dress with a round neck, snap-button front, flutter ruffle sleeves and a ruffled hem. Easy, flattering and perfect for brunch, church or a casual day out.",
+      "details": {
+        "Material": "Denim",
+        "Pattern": "Solid",
+        "Sleeve Length": "Sleeveless",
+        "Sleeve Style": "Flutter Sleeve",
+        "Neckline": "Round Neck",
+        "Dress Length": "Knee Length",
+        "Fit": "A-Line",
+        "Occasion": "Casual",
+        "Style": "Casual"
+      }
+    }
+  ]
+}
