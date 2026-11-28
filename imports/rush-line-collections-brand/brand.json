@@ -1,0 +1,36 @@
+{
+  "store_slug": "rush-line-collections",
+  "brand": {
+    "brand_colour_primary": "#1B1D22",
+    "brand_colour_secondary": "#C8A15A",
+    "hero_layout": "split",
+    "hero_headline": "Step out sharp.",
+    "hero_subtext": "Dress shoes, loafers, statement shirts, denim and caps for the man who wants to be noticed.",
+    "hero_cta_label": "Shop the collection",
+    "hero_cta_target": "shop",
+    "font_pairing": "heritage",
+    "button_style": "sharp",
+    "card_corners": "soft",
+    "card_surface": "outlined",
+    "page_tone": "plain",
+    "sections": ["collections", "story", "proof"],
+    "story_title": "Built for men who dress with intent",
+    "story_body": "Rush Line Collections brings together the pieces that finish a look: polished dress shoes and loafers, bold statement shirts, everyday denim and caps. Every pair and every piece is picked for its finish, its fit and the way it makes you carry yourself.",
+    "story_points": ["Dress shoes, loafers and sneakers", "Statement shirts and denim", "Sizes 40 to 46 in many styles", "Message us for your size"],
+    "announcement_text": "New in: dress shoes, shirts, denim and caps. Shop now",
+    "announcement_target": "shop",
+    "seo_title": "Rush Line Collections | Men's Shoes, Shirts & Denim",
+    "seo_description": "Shop Rush Line Collections on CoSign: men's dress shoes, loafers, sneakers, statement shirts, denim and caps. Pay securely on CoSign."
+  },
+  "announcement_days": 14,
+  "collections": [
+    {"title": "Dress shoes", "kind": "category", "category": "Shoes > Formal Shoes"},
+    {"title": "Loafers", "kind": "category", "category": "Shoes > Loafers & Moccasins"},
+    {"title": "Statement shirts", "kind": "category", "category": "Men's Clothing > Casual Shirts"},
+    {"title": "Caps", "kind": "category", "category": "Fashion Accessories > Hats & Caps"}
+  ],
+  "profile": {
+    "bio": "Men's dress shoes, loafers, statement shirts, denim and caps. Step out sharp. Message us for sizes and styling help."
+  },
+  "images": {"hero": "hero.jpg", "story": "story.jpg", "logo": "logo.png", "banner": "banner.jpg"}
+}
