@@ -134,7 +134,7 @@
       "name": "Classic Short Sleeve Polo Shirt",
       "category": "Men's Clothing > T-Shirts & Polos",
       "price": "250.00",
-      "description": "A classic plain polo with a soft collar, buttoned placket and short sleeves. Neat enough for work and church, relaxed enough for weekends. Comes in Olive and Khaki.",
+      "description": "A classic plain polo with a soft collar, buttoned placket and short sleeves. Neat enough for work and church, relaxed enough for weekends. Comes in Olive, Khaki and Navy.",
       "details": {
         "Pattern": "Solid",
         "Material": "Cotton",
@@ -155,6 +155,12 @@
           "colour": "Khaki",
           "views": [
             "khaki"
+          ]
+        },
+        {
+          "colour": "Navy",
+          "views": [
+            "navy"
           ]
         }
       ]

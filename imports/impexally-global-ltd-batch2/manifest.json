@@ -1,0 +1,129 @@
+{
+  "store_slug": "impexally-global-ltd",
+  "defaults": {
+    "sizes": [],
+    "stock": 5,
+    "condition": "new"
+  },
+  "products": [
+    {
+      "key": "dark-blue-cargo-skinny-jeans",
+      "name": "Dark Blue Cargo Skinny Jeans",
+      "category": "Men's Clothing > Jeans",
+      "price": "250.00",
+      "colour": "Denim Blue",
+      "description": "Dark wash stretch denim jeans with a modern cargo twist: flap side pockets on the thighs, curved panel seams across the front and a button fly. Slim through the leg with a tapered ankle. Sharp with sneakers and a plain tee.",
+      "details": {
+        "Material": "Denim",
+        "Pattern": "Solid",
+        "Leg Style": "Cargo",
+        "Fit": "Slim Fit",
+        "Stretch": "Slight Stretch",
+        "Occasion": "Casual",
+        "Style": "Streetwear"
+      }
+    },
+    {
+      "key": "dark-blue-ribbed-knee-biker-skinny-jeans",
+      "name": "Dark Blue Ribbed-Knee Biker Skinny Jeans",
+      "category": "Men's Clothing > Jeans",
+      "price": "250.00",
+      "colour": "Denim Blue",
+      "description": "Biker-style skinny jeans in a deep blue stretch denim, with ribbed knee panels, diagonal seams on the thighs, contrast gold stitching and light distressing. Snug fit that stacks nicely over sneakers and boots.",
+      "details": {
+        "Material": "Denim",
+        "Pattern": "Solid",
+        "Leg Style": "Skinny",
+        "Fit": "Skinny",
+        "Stretch": "Medium Stretch",
+        "Occasion": "Casual",
+        "Style": "Streetwear"
+      }
+    },
+    {
+      "key": "distressed-baggy-denim-shorts",
+      "name": "Distressed Baggy Denim Shorts",
+      "category": "Men's Clothing > Shorts",
+      "price": "250.00",
+      "colour": "Denim Blue",
+      "description": "Long, baggy denim shorts in a faded mid-blue wash with whiskering and ripped details. A relaxed knee-length streetwear fit with a zip fly and five pockets. Made for hot days and easy weekend fits.",
+      "details": {
+        "Material": "Denim",
+        "Pattern": "Solid",
+        "Leg Style": "Baggy",
+        "Fit": "Loose Fit",
+        "Occasion": "Casual",
+        "Style": "Streetwear"
+      }
+    },
+    {
+      "key": "grey-check-flannel-button-up-shirt",
+      "name": "Grey Check Flannel Button-Up Shirt",
+      "category": "Men's Clothing > Casual Shirts",
+      "price": "250.00",
+      "colour": "Grey",
+      "description": "A soft brushed long-sleeve shirt in a grey and blue windowpane check with cream lines. Classic collar, full button front and buttoned cuffs. Wear it buttoned with jeans or open over a tee as a light layer.",
+      "details": {
+        "Pattern": "Plaid/Check",
+        "Sleeve Length": "Long Sleeve",
+        "Collar Type": "Classic Collar",
+        "Fit": "Regular Fit",
+        "Occasion": "Casual",
+        "Style": "Smart Casual"
+      }
+    },
+    {
+      "key": "black-risk-graphic-oversized-tee",
+      "name": "Black \"Risk\" Graphic Oversized Tee",
+      "category": "Men's Clothing > T-Shirts & Polos",
+      "price": "250.00",
+      "colour": "Black",
+      "description": "A heavyweight-look black tee with a bold white outline \"RISK\" keycap graphic across the chest. Oversized drop-shoulder fit for a clean streetwear look.",
+      "details": {
+        "Pattern": "Letter Print",
+        "Material": "Cotton",
+        "Sleeve Length": "Short Sleeve",
+        "Collar Type": "Collarless",
+        "Fit": "Oversized",
+        "Occasion": "Casual",
+        "Style": "Streetwear"
+      }
+    },
+    {
+      "key": "sage-green-crest-knit-sweater",
+      "name": "Sage Green Crest Knit Sweater",
+      "category": "Men's Clothing > Sweaters & Hoodies",
+      "price": "250.00",
+      "colour": "Sage",
+      "description": "A fine-knit crew neck sweater in soft sage green with a small embroidered crest on the chest and ribbed neck, cuffs and hem. Smart enough for the office, relaxed enough for evenings out.",
+      "details": {
+        "Material": "Knit",
+        "Pattern": "Embroidered",
+        "Sleeve Length": "Long Sleeve",
+        "Fit": "Regular Fit",
+        "Occasion": "Casual",
+        "Style": "Smart Casual",
+        "Season": "Cool Evenings / Layering"
+      }
+    },
+    {
+      "key": "lightweight-mesh-running-sneakers",
+      "name": "Lightweight Mesh Running Sneakers",
+      "category": "Shoes > Sneakers",
+      "price": "250.00",
+      "description": "Breathable knit-mesh sneakers with a sporty gradient design, a pull tab at the heel and a thick, cushioned white sole for all-day comfort. Great for walking, gym and everyday wear. Comes in Blue and Black/Teal.",
+      "details": {
+        "Closure Type": "Lace-Up",
+        "Ankle Height": "Low Top",
+        "Toe Shape": "Round Toe",
+        "Material": "Mesh",
+        "Occasion": "Casual",
+        "Style": "Sporty"
+      },
+      "colours": [
+        {"colour": "Sky Blue", "views": ["blue"]},
+        {"colour": "Black", "views": ["black", "black-2"]}
+      ]
+    }
+  ]
+}
