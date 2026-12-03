@@ -1,0 +1,109 @@
+{
+  "store_slug": "impexally-global-ltd",
+  "defaults": {
+    "sizes": [],
+    "stock": 5,
+    "condition": "new"
+  },
+  "products": [
+    {
+      "key": "saint-tears-graphic-oversized-tee",
+      "name": "Black \"Saint Tears\" Graphic Oversized Tee",
+      "category": "Men's Clothing > T-Shirts & Polos",
+      "price": "250.00",
+      "colour": "Black",
+      "description": "A black oversized tee with a bold blue bubble-letter \"Saint Tears\" graphic on the chest. Drop shoulders and a boxy fit for an easy streetwear look with joggers or baggy jeans.",
+      "details": {
+        "Pattern": "Letter Print",
+        "Material": "Cotton",
+        "Sleeve Length": "Short Sleeve",
+        "Collar Type": "Collarless",
+        "Fit": "Oversized",
+        "Occasion": "Casual",
+        "Style": "Streetwear"
+      }
+    },
+    {
+      "key": "classic-stretch-slim-jeans",
+      "name": "Classic Stretch Slim Jeans",
+      "category": "Men's Clothing > Jeans",
+      "price": "250.00",
+      "description": "Everyday five-pocket jeans in a soft stretch denim with contrast stitching and a leather-look waist patch. Slim through the leg without being tight, so they work for the office, church and weekends. Comes in Medium Wash and Dark Indigo.",
+      "details": {
+        "Material": "Denim",
+        "Pattern": "Solid",
+        "Leg Style": "Slim",
+        "Fit": "Slim Fit",
+        "Stretch": "Slight Stretch",
+        "Occasion": "Everyday",
+        "Style": "Classic"
+      },
+      "colours": [
+        {
+          "colour": "Denim Blue",
+          "views": [
+            "medium-wash"
+          ]
+        },
+        {
+          "colour": "Navy",
+          "views": [
+            "dark-indigo"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "black-studded-side-stripe-joggers",
+      "name": "Black Studded Side-Stripe Joggers",
+      "category": "Men's Clothing > Trousers & Chinos",
+      "price": "250.00",
+      "colour": "Black",
+      "description": "Thick, cosy black joggers with grey contrast stripes down the legs lined with silver studs. Elastic drawstring waist, side pockets and a straight leg. Comfortable with a statement edge.",
+      "details": {
+        "Pattern": "Striped",
+        "Leg Style": "Jogger",
+        "Fit": "Relaxed Fit",
+        "Stretch": "Medium Stretch",
+        "Occasion": "Casual",
+        "Style": "Streetwear"
+      }
+    },
+    {
+      "key": "oversized-jacquard-knit-sweater",
+      "name": "Oversized Jacquard Knit Sweater",
+      "category": "Men's Clothing > Sweaters & Hoodies",
+      "price": "250.00",
+      "description": "A chunky, oversized crew neck sweater with an all-over jacquard knit pattern, drop shoulders and ribbed cuffs and hem. Bold statement knitwear for cool evenings and harmattan mornings. Pick your design: Mint Wave (black with mint motifs), Red Camo Stripe, or Red Glitch.",
+      "details": {
+        "Material": "Knit",
+        "Pattern": "Abstract",
+        "Sleeve Length": "Long Sleeve",
+        "Fit": "Oversized",
+        "Occasion": "Casual",
+        "Style": "Streetwear",
+        "Season": "Harmattan (Dry Season)"
+      },
+      "colours": [
+        {
+          "colour": "Mint",
+          "views": [
+            "wave"
+          ]
+        },
+        {
+          "colour": "Red",
+          "views": [
+            "camo-stripe"
+          ]
+        },
+        {
+          "colour": "Burgundy",
+          "views": [
+            "glitch"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -111,7 +111,7 @@
       "name": "Lightweight Mesh Running Sneakers",
       "category": "Shoes > Sneakers",
       "price": "250.00",
-      "description": "Breathable knit-mesh sneakers with a sporty gradient design, a pull tab at the heel and a thick, cushioned white sole for all-day comfort. Great for walking, gym and everyday wear. Comes in Blue and Black/Teal.",
+      "description": "Breathable knit-mesh sneakers with a sporty gradient design, a pull tab at the heel and a thick, cushioned white sole for all-day comfort. Great for walking, gym and everyday wear. Comes in Blue, Black/Teal and Mint/Orange.",
       "details": {
         "Closure Type": "Lace-Up",
         "Ankle Height": "Low Top",
@@ -121,8 +121,25 @@
         "Style": "Sporty"
       },
       "colours": [
-        {"colour": "Sky Blue", "views": ["blue"]},
-        {"colour": "Black", "views": ["black", "black-2"]}
+        {
+          "colour": "Sky Blue",
+          "views": [
+            "blue"
+          ]
+        },
+        {
+          "colour": "Black",
+          "views": [
+            "black",
+            "black-2"
+          ]
+        },
+        {
+          "colour": "Mint",
+          "views": [
+            "mint-orange"
+          ]
+        }
       ]
     }
   ]
