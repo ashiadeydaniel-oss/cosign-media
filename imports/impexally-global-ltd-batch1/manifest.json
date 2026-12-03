@@ -1,0 +1,163 @@
+{
+  "store_slug": "impexally-global-ltd",
+  "defaults": {
+    "sizes": [],
+    "stock": 5,
+    "condition": "new"
+  },
+  "products": [
+    {
+      "key": "hooded-denim-trucker-jacket",
+      "name": "Distressed Denim Trucker Jacket with Detachable-Look Hood",
+      "category": "Men's Clothing > Jackets & Coats",
+      "price": "250.00",
+      "description": "A layered streetwear denim jacket with a built-in white hoodie look: white cotton hood with drawstrings, white ribbed cuffs and a ribbed hem peeking out underneath. Ripped and frayed details, a utility flap pocket on the sleeve with an embroidered patch, chest pockets and a button front. Two jackets in one look, no extra layer needed. Comes in Dark Wash, Light Wash and Black.",
+      "details": {
+        "Material": "Denim",
+        "Pattern": "Solid",
+        "Sleeve Length": "Long Sleeve",
+        "Fit": "Relaxed Fit",
+        "Occasion": "Casual",
+        "Style": "Streetwear"
+      },
+      "colours": [
+        {
+          "colour": "Denim Blue",
+          "views": [
+            "dark-wash"
+          ]
+        },
+        {
+          "colour": "Sky Blue",
+          "views": [
+            "light-wash"
+          ]
+        },
+        {
+          "colour": "Black",
+          "views": [
+            "black"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cable-knit-v-neck-two-piece-set",
+      "name": "Men's Cable-Knit V-Neck Two-Piece Set",
+      "category": "Men's Clothing > T-Shirts & Polos",
+      "price": "250.00",
+      "description": "A soft textured cable-knit two-piece: a relaxed half-sleeve top with a wide ribbed V-neck collar, plus matching drawstring bottoms with pockets. Effortless and put-together for vacations, beach days, outings and Sunday chilling. Pick your design: Plain White, Lion Crest, Tribal Print, Geometric, Brushstroke Stripe and Palm Tree come with long pants; Patchwork, Butterfly and Blue Floral come with shorts.",
+      "details": {
+        "Material": "Knit",
+        "Sleeve Length": "Elbow Sleeve",
+        "Collar Type": "Collarless",
+        "Fit": "Relaxed Fit",
+        "Occasion": "Casual",
+        "Style": "Smart Casual"
+      },
+      "colours": [
+        {
+          "colour": "White",
+          "views": [
+            "plain-white"
+          ]
+        },
+        {
+          "colour": "Off-White",
+          "views": [
+            "lion-crest"
+          ]
+        },
+        {
+          "colour": "Rust",
+          "views": [
+            "tribal"
+          ]
+        },
+        {
+          "colour": "Black",
+          "views": [
+            "geometric"
+          ]
+        },
+        {
+          "colour": "Beige",
+          "views": [
+            "brushstroke"
+          ]
+        },
+        {
+          "colour": "Navy",
+          "views": [
+            "palm-tree"
+          ]
+        },
+        {
+          "colour": "Olive",
+          "views": [
+            "patchwork"
+          ]
+        },
+        {
+          "colour": "Multicolor",
+          "views": [
+            "butterfly"
+          ]
+        },
+        {
+          "colour": "Royal Blue",
+          "views": [
+            "blue-floral"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "black-asterisk-logo-crew-neck-tee",
+      "name": "Black Asterisk Logo Crew Neck Tee",
+      "category": "Men's Clothing > T-Shirts & Polos",
+      "price": "250.00",
+      "colour": "Black",
+      "description": "A clean black crew neck tee with a small white asterisk logo print on the chest. Soft, everyday fit that works with chinos, jeans or shorts, dressed up with a watch and belt or kept simple.",
+      "details": {
+        "Pattern": "Graphic Print",
+        "Material": "Cotton",
+        "Sleeve Length": "Short Sleeve",
+        "Collar Type": "Collarless",
+        "Fit": "Regular Fit",
+        "Occasion": "Casual",
+        "Style": "Smart Casual"
+      }
+    },
+    {
+      "key": "classic-short-sleeve-polo-shirt",
+      "name": "Classic Short Sleeve Polo Shirt",
+      "category": "Men's Clothing > T-Shirts & Polos",
+      "price": "250.00",
+      "description": "A classic plain polo with a soft collar, buttoned placket and short sleeves. Neat enough for work and church, relaxed enough for weekends. Comes in Olive and Khaki.",
+      "details": {
+        "Pattern": "Solid",
+        "Material": "Cotton",
+        "Sleeve Length": "Short Sleeve",
+        "Collar Type": "Polo Collar",
+        "Fit": "Regular Fit",
+        "Occasion": "Casual",
+        "Style": "Smart Casual"
+      },
+      "colours": [
+        {
+          "colour": "Olive",
+          "views": [
+            "olive"
+          ]
+        },
+        {
+          "colour": "Khaki",
+          "views": [
+            "khaki"
+          ]
+        }
+      ]
+    }
+  ]
+}
