@@ -1,0 +1,66 @@
+{
+  "store_slug": "k-p-styles",
+  "brand": {
+    "brand_colour_primary": "#4A2545",
+    "brand_colour_secondary": "#F3E3EA",
+    "hero_layout": "split",
+    "hero_headline": "Dressed for every moment, big and small.",
+    "hero_subtext": "Dresses for her, party looks for little ones and sharp sets for boys. One store for the whole family's best days.",
+    "hero_cta_label": "Shop the edit",
+    "hero_cta_target": "shop",
+    "font_pairing": "boutique",
+    "button_style": "pill",
+    "card_corners": "round",
+    "card_surface": "flat",
+    "page_tone": "tinted",
+    "sections": [
+      "collections",
+      "story",
+      "proof"
+    ],
+    "story_title": "Style that runs in the family",
+    "story_body": "K.P Styles dresses mothers and their little ones for the days that matter: weddings, birthdays, church and family photos. From elegant women's dresses to tulle party dresses and tailored blazers for kids, every piece is chosen to look special and feel easy.",
+    "story_points": [
+      "Women's dresses and tops",
+      "Kids' party and occasion wear",
+      "Matching looks for the family",
+      "Message us for sizes"
+    ],
+    "announcement_text": "New in: party dresses and kids' sets. Shop the edit",
+    "announcement_target": "shop",
+    "seo_title": "K.P Styles | Women's Dresses & Kids' Fashion",
+    "seo_description": "Shop K.P Styles on CoSign: women's dresses and tops, girls' party dresses, boys' sets and kids' blazers."
+  },
+  "announcement_days": 14,
+  "collections": [
+    {
+      "title": "Women's dresses",
+      "kind": "category",
+      "category": "Women's Clothing > Dresses"
+    },
+    {
+      "title": "Girls' dresses",
+      "kind": "category",
+      "category": "Kids & Baby Fashion > Girls' Dresses"
+    },
+    {
+      "title": "Boys' sets",
+      "kind": "category",
+      "category": "Kids & Baby Fashion > Boys' Trousers & Shorts"
+    },
+    {
+      "title": "Kids' blazers",
+      "kind": "category",
+      "category": "Kids & Baby Fashion > Kids' Outerwear"
+    }
+  ],
+  "profile": {
+    "bio": "Women's dresses and kids' occasion wear: party dresses, boys' sets and blazers. Message us for sizes."
+  },
+  "images": {
+    "hero": "hero.jpg",
+    "story": "story.jpg",
+    "logo": "logo.png",
+    "banner": "banner.jpg"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "store_slug": "hikma-gh",
+  "brand": {
+    "brand_colour_primary": "#1F3B33",
+    "brand_colour_secondary": "#EADFC8",
+    "hero_layout": "minimal",
+    "hero_headline": "Chosen with care. Worn with confidence.",
+    "hero_subtext": "Hikma means wisdom. Every piece here is picked with that in mind.",
+    "hero_cta_label": "Shop now",
+    "hero_cta_target": "shop",
+    "font_pairing": "heritage",
+    "button_style": "soft",
+    "card_corners": "soft",
+    "card_surface": "flat",
+    "page_tone": "tinted",
+    "sections": [
+      "collections",
+      "story",
+      "proof"
+    ],
+    "story_title": "The wisdom is in the choosing",
+    "story_body": "Hikma means wisdom, and that is how this store is built: fewer, better pieces, chosen for quality and how they make you feel. Take your time, find what speaks to you, and message us if you need help choosing.",
+    "story_points": [
+      "Carefully chosen pieces",
+      "Quality you can feel",
+      "Message us for help choosing"
+    ],
+    "announcement_text": "New in at Hikma GH. Shop now",
+    "announcement_target": "shop",
+    "seo_title": "Hikma GH | Shop on CoSign",
+    "seo_description": "Shop Hikma GH on CoSign: carefully chosen pieces, picked for quality and how they make you feel."
+  },
+  "announcement_days": 14,
+  "collections": [
+    {
+      "title": "New in",
+      "kind": "newest"
+    },
+    {
+      "title": "Best sellers",
+      "kind": "best_selling"
+    },
+    {
+      "title": "Top rated",
+      "kind": "top_rated"
+    }
+  ],
+  "profile": {
+    "bio": "Hikma means wisdom. Carefully chosen pieces, picked for quality. Message us for help choosing."
+  },
+  "images": {
+    "logo": "logo.png",
+    "banner": "banner.jpg"
+  }
+}

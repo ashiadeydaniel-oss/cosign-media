@@ -1,0 +1,56 @@
+{
+  "store_slug": "akos-boutique",
+  "brand": {
+    "brand_colour_primary": "#7A2E4A",
+    "brand_colour_secondary": "#F6E3DC",
+    "hero_layout": "minimal",
+    "hero_headline": "Beauty, made yours.",
+    "hero_subtext": "Makeup and beauty picks chosen to bring out your glow, every day.",
+    "hero_cta_label": "Shop beauty",
+    "hero_cta_target": "shop",
+    "font_pairing": "boutique",
+    "button_style": "pill",
+    "card_corners": "round",
+    "card_surface": "flat",
+    "page_tone": "tinted",
+    "sections": [
+      "collections",
+      "story",
+      "proof"
+    ],
+    "story_title": "Your glow, our favourite thing",
+    "story_body": "VIVS Cosmetics is about beauty that feels like you. We pick products we'd use ourselves and help you find the right match for your skin and your style. Not sure what suits you? Send us a message and we'll help.",
+    "story_points": [
+      "Hand-picked beauty favourites",
+      "Help finding your match",
+      "Message us anytime"
+    ],
+    "announcement_text": "New in at VIVS Cosmetics. Shop beauty",
+    "announcement_target": "shop",
+    "seo_title": "VIVS Cosmetics | Makeup & Beauty",
+    "seo_description": "Shop VIVS Cosmetics on CoSign: hand-picked makeup and beauty favourites, with help finding your match."
+  },
+  "announcement_days": 14,
+  "collections": [
+    {
+      "title": "New in",
+      "kind": "newest"
+    },
+    {
+      "title": "Best sellers",
+      "kind": "best_selling"
+    },
+    {
+      "title": "Under GH₵100",
+      "kind": "under",
+      "value": "100"
+    }
+  ],
+  "profile": {
+    "bio": "Hand-picked makeup and beauty favourites. Message us and we'll help you find your match."
+  },
+  "images": {
+    "logo": "logo.png",
+    "banner": "banner.jpg"
+  }
+}

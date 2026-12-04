@@ -1,0 +1,65 @@
+{
+  "store_slug": "impexally-global-ltd",
+  "brand": {
+    "brand_colour_primary": "#0F1A2B",
+    "brand_colour_secondary": "#C9D3E0",
+    "hero_layout": "split",
+    "hero_headline": "Everyday wear, done properly.",
+    "hero_subtext": "Denim, graphic tees, knits and sneakers. The pieces you'll wear on repeat.",
+    "hero_cta_label": "Shop now",
+    "hero_cta_target": "shop",
+    "font_pairing": "tech",
+    "button_style": "soft",
+    "card_corners": "soft",
+    "card_surface": "outlined",
+    "page_tone": "plain",
+    "sections": [
+      "collections",
+      "story",
+      "proof"
+    ],
+    "story_title": "Built for the everyday",
+    "story_body": "Impexally Global brings in menswear made for real life: well-cut jeans and cargo denim, oversized graphic tees, warm knits and comfortable sneakers. Easy to style, easy to wear, and picked to last.",
+    "story_points": [
+      "Jeans and cargo denim",
+      "Graphic tees and knits",
+      "Sneakers for every day",
+      "Message us for your size"
+    ],
+    "announcement_text": "New in: denim, knits and graphic tees. Shop now",
+    "announcement_target": "shop",
+    "seo_title": "Impexally Global | Men's Denim, Tees & Knits",
+    "seo_description": "Shop Impexally Global on CoSign: men's jeans, cargo denim, graphic tees, knit sweaters and sneakers."
+  },
+  "announcement_days": 14,
+  "collections": [
+    {
+      "title": "New in",
+      "kind": "newest"
+    },
+    {
+      "title": "Denim",
+      "kind": "category",
+      "category": "Men's Clothing > Jeans"
+    },
+    {
+      "title": "Graphic tees",
+      "kind": "category",
+      "category": "Men's Clothing > T-Shirts & Polos"
+    },
+    {
+      "title": "Knits & hoodies",
+      "kind": "category",
+      "category": "Men's Clothing > Sweaters & Hoodies"
+    }
+  ],
+  "profile": {
+    "bio": "Men's denim, graphic tees, knits and sneakers. Everyday wear, done properly. Message us for sizes."
+  },
+  "images": {
+    "hero": "hero.jpg",
+    "story": "story.jpg",
+    "logo": "logo.png",
+    "banner": "banner.jpg"
+  }
+}

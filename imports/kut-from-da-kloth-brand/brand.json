@@ -1,0 +1,60 @@
+{
+  "store_slug": "kut-from-da-kloth",
+  "brand": {
+    "brand_colour_primary": "#16181D",
+    "brand_colour_secondary": "#E2B44B",
+    "hero_layout": "split",
+    "hero_headline": "Cut different. Dressed right.",
+    "hero_subtext": "Embroidered shirts, bold prints and clean polos for the man who likes his fit to talk first.",
+    "hero_cta_label": "Shop the fits",
+    "hero_cta_target": "shop",
+    "font_pairing": "market",
+    "button_style": "sharp",
+    "card_corners": "soft",
+    "card_surface": "flat",
+    "page_tone": "plain",
+    "sections": [
+      "collections",
+      "story",
+      "proof"
+    ],
+    "story_title": "Made from a different cloth",
+    "story_body": "Kut From Da Kloth is menswear with personality. Embroidered camp-collar shirts, statement prints and polos you can wear from Friday service to Saturday plans. Every piece is picked for its finish and the way it sits on you.",
+    "story_points": [
+      "Embroidered and print shirts",
+      "Polos for every day",
+      "Picked for fit and finish",
+      "Message us for your size"
+    ],
+    "announcement_text": "New in: embroidered shirts and polos. Shop now",
+    "announcement_target": "shop",
+    "seo_title": "Kut From Da Kloth | Men's Shirts & Polos",
+    "seo_description": "Shop Kut From Da Kloth on CoSign: embroidered shirts, bold print shirts and everyday polos for men."
+  },
+  "announcement_days": 14,
+  "collections": [
+    {
+      "title": "New in",
+      "kind": "newest"
+    },
+    {
+      "title": "Statement shirts",
+      "kind": "category",
+      "category": "Men's Clothing > Casual Shirts"
+    },
+    {
+      "title": "Polos & tees",
+      "kind": "category",
+      "category": "Men's Clothing > T-Shirts & Polos"
+    }
+  ],
+  "profile": {
+    "bio": "Embroidered shirts, bold prints and clean polos for men. Cut different. Message us for sizes."
+  },
+  "images": {
+    "hero": "hero.jpg",
+    "story": "story.jpg",
+    "logo": "logo.png",
+    "banner": "banner.jpg"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "store_slug": "amalgamationgodeye-ventures",
+  "brand": {
+    "brand_colour_primary": "#0F3D33",
+    "brand_colour_secondary": "#CFA95E",
+    "hero_layout": "split",
+    "hero_headline": "Everything you need to step out.",
+    "hero_subtext": "Shirts, matching sets, denim, sandals and shoes for him and her, all in one place.",
+    "hero_cta_label": "Shop the collection",
+    "hero_cta_target": "shop",
+    "font_pairing": "heritage",
+    "button_style": "sharp",
+    "card_corners": "soft",
+    "card_surface": "flat",
+    "page_tone": "tinted",
+    "sections": [
+      "collections",
+      "story",
+      "proof"
+    ],
+    "story_title": "The full look, in one store",
+    "story_body": "AmalgamationGodEye Ventures brings the whole outfit together. Statement shirts and two-piece sets, denim for men and women, polished shoes and easy sandals. Pick one piece or build the full look, top to toe.",
+    "story_points": [
+      "Shirts, sets and denim",
+      "Sandals, slides and shoes",
+      "Styles for men and women",
+      "Message us for your size"
+    ],
+    "announcement_text": "New in: shirts, sets and sandals. Shop now",
+    "announcement_target": "shop",
+    "seo_title": "AmalgamationGodEye Ventures | Shirts, Denim & Sandals",
+    "seo_description": "Shop AmalgamationGodEye Ventures on CoSign: men's shirts and sets, denim, shoes, sandals and slides."
+  },
+  "announcement_days": 14,
+  "collections": [
+    {
+      "title": "New in",
+      "kind": "newest"
+    },
+    {
+      "title": "Shirts",
+      "kind": "category",
+      "category": "Men's Clothing > Casual Shirts"
+    },
+    {
+      "title": "Tees & polos",
+      "kind": "category",
+      "category": "Men's Clothing > T-Shirts & Polos"
+    },
+    {
+      "title": "Sandals & slides",
+      "kind": "category",
+      "category": "Shoes > Sandals & Slides"
+    }
+  ],
+  "profile": {
+    "bio": "Shirts, sets, denim, shoes and sandals for men and women. The full look in one store. Message us for sizes."
+  },
+  "images": {
+    "hero": "hero.jpg",
+    "story": "story.jpg",
+    "logo": "logo.png",
+    "banner": "banner.jpg"
+  }
+}
