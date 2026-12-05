@@ -1,0 +1,469 @@
+{
+  "store_slug": "k-p-styles",
+  "defaults": {
+    "sizes": [],
+    "stock": 5,
+    "condition": "new"
+  },
+  "products": [
+    {
+      "key": "kids-ff-monogram-lace-up-knee-boots",
+      "name": "Kids' Monogram Lace-Up Knee-High Boots",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "120.00",
+      "stock": 10,
+      "colour": "Brown",
+      "description": "Tall lace-up boots with a tan and black monogram panel, black leather foot and a chunky grip sole. A side zip makes them easy to put on.",
+      "details": {
+        "Material": "Leather",
+        "Pattern": "Letter Print",
+        "Occasion": "Casual",
+        "Style": "Trendy",
+        "Ankle Height": "Knee-High"
+      }
+    },
+    {
+      "key": "kids-oblique-monogram-gold-cd-boots",
+      "name": "Kids' Monogram Canvas Boots with Gold Emblem",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "135.00",
+      "stock": 9,
+      "colour": "Navy",
+      "description": "Black leather boots with a navy and white monogram canvas shaft and a gold emblem. Stylish, warm and easy to pull on.",
+      "details": {
+        "Pattern": "Letter Print",
+        "Occasion": "Party",
+        "Style": "Trendy",
+        "Ankle Height": "Calf Boot"
+      }
+    },
+    {
+      "key": "kids-monogram-strap-combat-ankle-boots",
+      "name": "Kids' Monogram Strap Combat Ankle Boots",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "120.00",
+      "stock": 5,
+      "colour": "Brown",
+      "description": "Brown monogram combat boots with black leather toes, a gold buckle strap and a lug sole. Tough and trendy.",
+      "details": {
+        "Material": "Leather",
+        "Pattern": "Letter Print",
+        "Occasion": "Casual",
+        "Style": "Streetwear",
+        "Ankle Height": "Ankle Boot"
+      }
+    },
+    {
+      "key": "kids-white-red-yellow-jordan-mid-sneakers",
+      "name": "Kids' White, Red & Yellow Mid Sneakers",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "145.00",
+      "stock": 8,
+      "colour": "White",
+      "description": "White mid-top sneakers with red and yellow accents and a cushioned air sole. Comfortable for play, school and weekends.",
+      "details": {
+        "Material": "Leather",
+        "Pattern": "Colour Block",
+        "Occasion": "Sportswear",
+        "Style": "Sporty",
+        "Ankle Height": "Mid Top"
+      }
+    },
+    {
+      "key": "kids-wheat-lace-up-zip-ankle-boots",
+      "name": "Kids' Wheat Lace-Up Zip Ankle Boots",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "135.00",
+      "stock": 9,
+      "colour": "Mustard",
+      "description": "Classic wheat suede-look ankle boots with chunky laces, a side zip and a rugged sole. Easy to wear with everything.",
+      "details": {
+        "Material": "Suede",
+        "Occasion": "Casual",
+        "Style": "Casual",
+        "Ankle Height": "Ankle Boot"
+      }
+    },
+    {
+      "key": "kids-black-strap-lace-school-sneakers",
+      "name": "Kids' Black Strap & Lace School Sneakers",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "125.00",
+      "stock": 5,
+      "colour": "Black",
+      "description": "Black leather school shoes with a hook-and-loop strap over the laces for quick, easy wear. Smart and comfortable.",
+      "details": {
+        "Material": "Leather",
+        "Occasion": "Casual",
+        "Style": "Classic",
+        "Ankle Height": "Low Top"
+      }
+    },
+    {
+      "key": "kids-sail-black-jordan-1-mid-sneakers",
+      "name": "Kids' Sail & Black Mid Sneakers",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "140.00",
+      "stock": 9,
+      "colour": "Cream",
+      "description": "Sail-white and black mid-top sneakers with a padded collar and grippy sole. A streetwear classic sized for kids.",
+      "details": {
+        "Material": "Leather",
+        "Pattern": "Colour Block",
+        "Occasion": "Casual",
+        "Style": "Streetwear",
+        "Ankle Height": "Mid Top"
+      }
+    },
+    {
+      "key": "kids-grey-ostrich-texture-penny-loafers",
+      "name": "Kids' Grey Ostrich-Texture Penny Loafers",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "145.00",
+      "stock": 10,
+      "colour": "Grey",
+      "description": "Grey ostrich-textured loafers with a black strap and silver-tone hardware. Smart for church, parties and special days.",
+      "details": {
+        "Material": "Leather",
+        "Pattern": "Animal Print",
+        "Occasion": "Party",
+        "Style": "Classic"
+      }
+    },
+    {
+      "key": "kids-black-suede-penny-driving-loafers",
+      "name": "Kids' Black Suede Penny Driving Loafers",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "120.00",
+      "stock": 10,
+      "colour": "Black",
+      "description": "Soft black suede penny loafers with a white sole and a grippy driving-style rubber pebble sole. Smart and comfortable.",
+      "details": {
+        "Material": "Suede",
+        "Occasion": "Party",
+        "Style": "Classic"
+      }
+    },
+    {
+      "key": "kids-brown-one-step-lace-up-sneakers",
+      "name": "Kids' Brown Lace-Up Sneakers",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "145.00",
+      "stock": 7,
+      "colour": "Brown",
+      "description": "Brown lace-up sneakers with a clean white sole. An everyday pair that goes with everything.",
+      "details": {
+        "Material": "Synthetic Leather",
+        "Occasion": "Casual",
+        "Style": "Casual",
+        "Ankle Height": "Low Top"
+      }
+    },
+    {
+      "key": "kids-brown-double-monk-strap-loafers",
+      "name": "Kids' Brown Double Monk Strap Shoes",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "125.00",
+      "stock": 9,
+      "colour": "Brown",
+      "description": "Brown double monk strap shoes with silver buckles. A smart choice for church, weddings and occasions.",
+      "details": {
+        "Material": "Leather",
+        "Occasion": "Formal",
+        "Style": "Classic"
+      }
+    },
+    {
+      "key": "kids-black-patent-sparkle-bow-mary-janes",
+      "name": "Girls' Black Patent Sparkle Bow Mary Janes",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "120.00",
+      "stock": 8,
+      "colour": "Black",
+      "description": "Glossy black patent Mary Janes with a sparkly bow and ruched strap. Sweet and shiny for parties and church.",
+      "details": {
+        "Material": "Patent Leather",
+        "Occasion": "Party",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "kids-black-patent-croc-lace-up-ankle-boots",
+      "name": "Kids' Black Patent Croc Lace-Up Ankle Boots",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "135.00",
+      "stock": 8,
+      "colour": "Black",
+      "description": "Black patent ankle boots with croc-embossed panels and laces. Shiny, smart and a little bit bold.",
+      "details": {
+        "Material": "Patent Leather",
+        "Pattern": "Animal Print",
+        "Occasion": "Party",
+        "Style": "Trendy",
+        "Ankle Height": "Ankle Boot"
+      }
+    },
+    {
+      "key": "kids-black-patent-bow-tuxedo-loafers",
+      "name": "Kids' Black Patent Bow Tuxedo Loafers",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "135.00",
+      "stock": 7,
+      "colour": "Black",
+      "description": "Black patent tuxedo loafers with a velvet-look bow and gold hardware. Perfect for weddings and formal events.",
+      "details": {
+        "Material": "Patent Leather",
+        "Occasion": "Formal",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "kids-cream-pearl-strap-sock-mary-jane-boots",
+      "name": "Girls' Cream Pearl Strap Sock Mary Jane Boots",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "150.00",
+      "stock": 6,
+      "colour": "Cream",
+      "description": "Cream Mary Jane shoes with a pearl-trimmed strap and a black knit sock collar on a chunky sole. Cute and on trend.",
+      "details": {
+        "Occasion": "Party",
+        "Style": "Trendy",
+        "Ankle Height": "Ankle Boot"
+      }
+    },
+    {
+      "key": "kids-tan-studded-square-toe-clog-mules",
+      "name": "Girls' Tan Studded Square-Toe Clog Mules",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "130.00",
+      "stock": 5,
+      "colour": "Tan",
+      "description": "Tan leather square-toe clog mules with stud trim and a wooden-look heel. Easy to slip on and very stylish.",
+      "details": {
+        "Material": "Leather",
+        "Occasion": "Casual",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "kids-gg-canvas-high-top-sneakers",
+      "name": "Kids' Monogram Canvas High-Top Sneakers",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "120.00",
+      "stock": 6,
+      "colour": "Beige",
+      "description": "Beige monogram canvas high-top sneakers with white trim and laces. A stylish everyday pair.",
+      "details": {
+        "Pattern": "Letter Print",
+        "Occasion": "Casual",
+        "Style": "Trendy",
+        "Ankle Height": "High Top"
+      }
+    },
+    {
+      "key": "kids-black-patent-purple-sole-combat-boots",
+      "name": "Kids' Black Patent Purple-Sole Combat Boots",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "150.00",
+      "stock": 7,
+      "colour": "Black",
+      "description": "Glossy black patent combat boots with purple laces and a chunky purple sole. A bold statement pair.",
+      "details": {
+        "Material": "Patent Leather",
+        "Occasion": "Casual",
+        "Style": "Edgy",
+        "Ankle Height": "Ankle Boot"
+      }
+    },
+    {
+      "key": "kids-white-ff-strap-high-top-sneakers",
+      "name": "Kids' White Monogram Strap High-Top Sneakers",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "145.00",
+      "stock": 7,
+      "colour": "White",
+      "description": "White leather high-top sneakers with a monogram strap and collar. Clean, cool and easy to fasten.",
+      "details": {
+        "Material": "Leather",
+        "Pattern": "Colour Block",
+        "Occasion": "Casual",
+        "Style": "Trendy",
+        "Ankle Height": "High Top"
+      }
+    },
+    {
+      "key": "kids-green-patent-logo-slingback-flats",
+      "name": "Girls' Green Patent Slingback Flats",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "140.00",
+      "stock": 9,
+      "colour": "Green",
+      "description": "Glossy green patent slingback flats with a triangle logo plate. A bright, polished pair for parties and outings.",
+      "details": {
+        "Material": "Patent Leather",
+        "Occasion": "Party",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "kids-black-triangle-plaque-lace-up-combat-boots",
+      "name": "Kids' Black Lace-Up Combat Boots with Plaque",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "125.00",
+      "stock": 10,
+      "colour": "Black",
+      "description": "Black leather lace-up combat boots with a triangle plaque and a thick lug sole. Tough and stylish.",
+      "details": {
+        "Material": "Leather",
+        "Occasion": "Casual",
+        "Style": "Streetwear",
+        "Ankle Height": "Ankle Boot"
+      }
+    },
+    {
+      "key": "kids-white-cross-strap-platform-sandals",
+      "name": "Girls' White Cross-Strap Platform Sandals",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "140.00",
+      "stock": 10,
+      "colour": "White",
+      "description": "White cross-strap sandals on a chunky platform with an ankle strap. Fun and comfortable for summer outings.",
+      "details": {
+        "Occasion": "Party",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "kids-black-croc-bb-plaque-slip-on-sneakers",
+      "name": "Kids' Black Croc Plaque Slip-On Sneakers",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "135.00",
+      "stock": 5,
+      "colour": "Black",
+      "description": "Black croc-embossed slip-on sneakers with a gold letter plaque and a white sole. Easy on, easy off.",
+      "details": {
+        "Material": "Leather",
+        "Pattern": "Animal Print",
+        "Occasion": "Casual",
+        "Style": "Trendy",
+        "Ankle Height": "Low Top"
+      }
+    },
+    {
+      "key": "kids-white-grey-green-strap-lace-sneakers",
+      "name": "Kids' White, Grey & Green Strap Sneakers",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "135.00",
+      "stock": 8,
+      "colour": "White",
+      "description": "White sneakers with grey and green panels, laces and an easy strap. Built for play.",
+      "details": {
+        "Pattern": "Colour Block",
+        "Occasion": "Sportswear",
+        "Style": "Sporty",
+        "Ankle Height": "Low Top"
+      }
+    },
+    {
+      "key": "kids-white-logo-bow-ankle-strap-ballet-flats",
+      "name": "Girls' White Logo Bow Ankle-Strap Ballet Flats",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "120.00",
+      "stock": 9,
+      "colour": "White",
+      "description": "White ballet flats with a black logo bow and ankle strap. Pretty and polished for parties and church.",
+      "details": {
+        "Material": "Leather",
+        "Pattern": "Letter Print",
+        "Occasion": "Party",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "kids-black-white-logo-band-slides",
+      "name": "Kids' Black & White Logo Band Slides",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "140.00",
+      "stock": 5,
+      "colour": "White",
+      "description": "White slides with a black and white logo band. Comfy for home, pool days and outings.",
+      "details": {
+        "Pattern": "Letter Print",
+        "Occasion": "Casual",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "kids-black-cc-slingback-loafers",
+      "name": "Girls' Black Slingback Loafers with Gold Emblem",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "140.00",
+      "stock": 10,
+      "colour": "Black",
+      "description": "Black leather slingback loafers with a white trim and gold emblem. Smart and grown-up for special days.",
+      "details": {
+        "Material": "Leather",
+        "Occasion": "Party",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "kids-black-patent-gold-chain-pointed-mules",
+      "name": "Girls' Black Patent Gold Chain Pointed Mules",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "130.00",
+      "stock": 10,
+      "colour": "Black",
+      "description": "Black patent pointed mules with a chunky gold chain. Easy to slip on and full of style.",
+      "details": {
+        "Material": "Patent Leather",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "kids-cream-lace-up-zip-ankle-boots",
+      "name": "Kids' Cream Lace-Up Zip Ankle Boots",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "140.00",
+      "stock": 9,
+      "colour": "Cream",
+      "description": "Cream suede-look ankle boots with brown laces, a side zip and a rugged sole.",
+      "details": {
+        "Material": "Suede",
+        "Occasion": "Casual",
+        "Style": "Casual",
+        "Ankle Height": "Ankle Boot"
+      }
+    },
+    {
+      "key": "kids-brown-dg-plaque-slingback-sandals",
+      "name": "Kids' Brown Plaque Slingback Sandals",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "140.00",
+      "stock": 10,
+      "colour": "Brown",
+      "description": "Brown leather slingback sandals with a gold letter plaque and black sole. Smart summer sandals.",
+      "details": {
+        "Material": "Leather",
+        "Occasion": "Casual",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "kids-white-mesh-navy-sole-chunky-lace-sneakers",
+      "name": "Kids' White Mesh Chunky Sneakers with Navy Sole",
+      "category": "Kids & Baby Fashion > Kids' Shoes",
+      "price": "150.00",
+      "stock": 9,
+      "colour": "White",
+      "description": "White mesh chunky sneakers with a navy sole and easy laces. Light and breathable for active days.",
+      "details": {
+        "Material": "Mesh",
+        "Occasion": "Sportswear",
+        "Style": "Sporty",
+        "Ankle Height": "Low Top"
+      }
+    }
+  ]
+}
