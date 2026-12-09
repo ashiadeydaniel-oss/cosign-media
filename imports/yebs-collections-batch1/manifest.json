@@ -1,0 +1,1050 @@
+{
+  "store_slug": "yebs-collections",
+  "defaults": {
+    "sizes": [],
+    "stock": 5,
+    "condition": "new"
+  },
+  "products": [
+    {
+      "key": "black-crystal-v-flap-shoulder-bag",
+      "name": "Black Crystal V-Flap Shoulder Bag",
+      "category": "Bags & Luggage > Handbags",
+      "price": "340.00",
+      "colour": "Black",
+      "description": "A sleek black shoulder bag with a sparkling crystal V emblem on the flap and gold hardware. Turns any outfit into an evening look.",
+      "details": {
+        "Gender": "Women",
+        "Bag Size": "Medium",
+        "Strap Type": "Shoulder Strap",
+        "Closure Type": "Magnetic Snap",
+        "Pattern": "Solid",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "black-patent-bucket-bag-cherry-charm",
+      "name": "Black Patent Bucket Bag with Cherry Charm",
+      "category": "Bags & Luggage > Handbags",
+      "price": "360.00",
+      "colour": "Black",
+      "description": "A glossy black patent bucket bag with a slim shoulder strap and a gold logo-bar fastening. Clean, polished and easy to carry.",
+      "details": {
+        "Gender": "Women",
+        "Bag Size": "Medium",
+        "Strap Type": "Shoulder Strap",
+        "Closure Type": "Open Top",
+        "Pattern": "Solid",
+        "Occasion": "Party",
+        "Style": "Quiet Luxury"
+      }
+    },
+    {
+      "key": "black-patent-triangle-plaque-bucket-bag",
+      "name": "Black Patent Top-Handle Bucket Bag",
+      "category": "Bags & Luggage > Handbags",
+      "price": "380.00",
+      "colour": "Black",
+      "description": "A structured black patent bucket bag with a top handle and a triangle plaque. Small, smart and statement-making.",
+      "details": {
+        "Gender": "Women",
+        "Bag Size": "Small",
+        "Strap Type": "Top Handle",
+        "Closure Type": "Open Top",
+        "Pattern": "Solid",
+        "Occasion": "Party",
+        "Style": "Quiet Luxury"
+      }
+    },
+    {
+      "key": "black-quilted-crystal-stud-top-handle-bag",
+      "name": "Black Quilted Crystal-Stud Top-Handle Bag",
+      "category": "Bags & Luggage > Handbags",
+      "price": "330.00",
+      "colour": "Black",
+      "description": "A black quilted velvet bag dotted with crystal studs, with a sturdy top handle and front pocket. Party-ready with a soft, rich feel.",
+      "details": {
+        "Gender": "Women",
+        "Bag Size": "Medium",
+        "Strap Type": "Top Handle",
+        "Closure Type": "Magnetic Snap",
+        "Pattern": "Solid",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "black-leather-zip-front-top-handle-bag",
+      "name": "Black Leather Zip-Front Top-Handle Bag",
+      "category": "Bags & Luggage > Handbags",
+      "price": "350.00",
+      "colour": "Black",
+      "description": "A structured black leather tote with twin top handles, a gold front zip pocket and a detachable strap. Made for work and everyday.",
+      "details": {
+        "Gender": "Women",
+        "Bag Size": "Medium",
+        "Strap Type": "Top Handle",
+        "Closure Type": "Zipper",
+        "Pattern": "Solid",
+        "Occasion": "Work/Office",
+        "Style": "Classic"
+      }
+    },
+    {
+      "key": "burgundy-velvet-monogram-mini-tote-flower-charm",
+      "name": "Burgundy Velvet Mini Tote with Flower Charm",
+      "category": "Bags & Luggage > Handbags",
+      "price": "250.00",
+      "colour": "Burgundy",
+      "description": "A rich burgundy velvet mini tote with a tonal pattern, top handles and a gold flower charm. Luxurious for weddings and parties.",
+      "details": {
+        "Gender": "Women",
+        "Bag Size": "Small",
+        "Strap Type": "Top Handle",
+        "Closure Type": "Zipper",
+        "Pattern": "Embroidered",
+        "Occasion": "Party",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "red-crystal-trim-v-flap-shoulder-bag",
+      "name": "Red Crystal-Trim V-Flap Shoulder Bag",
+      "category": "Bags & Luggage > Handbags",
+      "price": "320.00",
+      "colour": "Red",
+      "description": "A red shoulder bag edged with sparkling crystals and a bold V emblem. Made for celebrations and nights out.",
+      "details": {
+        "Gender": "Women",
+        "Bag Size": "Medium",
+        "Strap Type": "Shoulder Strap",
+        "Closure Type": "Magnetic Snap",
+        "Pattern": "Beaded",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "red-leather-framed-top-handle-bag",
+      "name": "Red Leather Framed Top-Handle Bag",
+      "category": "Bags & Luggage > Handbags",
+      "price": "310.00",
+      "colour": "Red",
+      "description": "A curved red leather bag with a gold frame clasp and a rounded top handle. A chic, timeless shape.",
+      "details": {
+        "Gender": "Women",
+        "Bag Size": "Medium",
+        "Strap Type": "Top Handle",
+        "Closure Type": "Clasp",
+        "Pattern": "Solid",
+        "Occasion": "Party",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "green-patent-chain-safety-pin-baguette-bag",
+      "name": "Green Patent Chain Baguette Bag",
+      "category": "Bags & Luggage > Handbags",
+      "price": "310.00",
+      "colour": "Green",
+      "description": "A deep green patent baguette bag with a chunky gold chain, a gold buckle and a safety-pin detail. Bold and fashion-forward.",
+      "details": {
+        "Gender": "Women",
+        "Bag Size": "Small",
+        "Strap Type": "Chain Strap",
+        "Closure Type": "Buckle",
+        "Pattern": "Solid",
+        "Occasion": "Party",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "black-crystal-stud-cherry-charm-handbag",
+      "name": "Black Crystal-Stud Handbag with Cherry Charm",
+      "category": "Bags & Luggage > Handbags",
+      "price": "320.00",
+      "colour": "Black",
+      "description": "A black handbag covered in crystal beading, with gold studs, a V clasp and a gold cherry charm. Sparkle you can carry.",
+      "details": {
+        "Gender": "Women",
+        "Bag Size": "Medium",
+        "Strap Type": "Top Handle",
+        "Closure Type": "Magnetic Snap",
+        "Pattern": "Beaded",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "monogram-canvas-studded-boston-bag",
+      "name": "Monogram Canvas Studded Boston Bag",
+      "category": "Bags & Luggage > Handbags",
+      "price": "320.00",
+      "colour": "Brown",
+      "description": "A brown monogram canvas Boston bag with leather handles, studded trim and gold corners. Roomy and classic.",
+      "details": {
+        "Gender": "Women",
+        "Bag Size": "Medium",
+        "Strap Type": "Top Handle",
+        "Closure Type": "Zipper",
+        "Pattern": "Letter Print",
+        "Occasion": "Everyday",
+        "Style": "Classic"
+      }
+    },
+    {
+      "key": "red-patent-mini-tote-crossbody-bag",
+      "name": "Red Patent Mini Tote Crossbody Bag",
+      "category": "Bags & Luggage > Crossbody Bags",
+      "price": "300.00",
+      "colour": "Red",
+      "description": "A glossy red patent mini tote with top handles and a detachable crossbody strap. Small, bright and easy to style.",
+      "details": {
+        "Gender": "Women",
+        "Bag Size": "Mini",
+        "Strap Type": "Detachable Strap",
+        "Closure Type": "Magnetic Snap",
+        "Pattern": "Solid",
+        "Occasion": "Party",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "black-crystal-handle-saddle-bag",
+      "name": "Black Saddle Bag with Crystal Handle",
+      "category": "Bags & Luggage > Handbags",
+      "price": "330.00",
+      "colour": "Black",
+      "description": "A black saddle-shape bag with a dazzling oversized crystal handle. A true statement for events.",
+      "details": {
+        "Gender": "Women",
+        "Bag Size": "Small",
+        "Strap Type": "Top Handle",
+        "Closure Type": "Magnetic Snap",
+        "Pattern": "Solid",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "black-tote-orange-scarf-bag",
+      "name": "Black Leather Tote with Orange Scarf",
+      "category": "Bags & Luggage > Tote Bags",
+      "price": "300.00",
+      "colour": "Black",
+      "description": "A spacious black leather tote with side buckles and a printed orange scarf tied to the handle. Smart for work and travel.",
+      "details": {
+        "Gender": "Women",
+        "Bag Size": "Large",
+        "Strap Type": "Top Handle",
+        "Closure Type": "Magnetic Snap",
+        "Pattern": "Solid",
+        "Occasion": "Work/Office",
+        "Style": "Classic"
+      }
+    },
+    {
+      "key": "black-patent-shell-bucket-bag",
+      "name": "Black Patent Shell Ring-Handle Bag",
+      "category": "Bags & Luggage > Handbags",
+      "price": "380.00",
+      "colour": "Black",
+      "description": "A sculptural black patent bag with fanned shell panels, gold studs and a round ring handle. Art you can carry.",
+      "details": {
+        "Gender": "Women",
+        "Bag Size": "Medium",
+        "Strap Type": "Top Handle",
+        "Closure Type": "Open Top",
+        "Pattern": "Solid",
+        "Occasion": "Party",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "black-pebbled-saddle-bag-gold-clasp",
+      "name": "Black Pebbled Saddle Bag with Gold Clasp",
+      "category": "Bags & Luggage > Crossbody Bags",
+      "price": "260.00",
+      "colour": "Black",
+      "description": "A black pebbled leather saddle bag with a gold clasp and a slim shoulder strap. Simple, elegant and goes with everything.",
+      "details": {
+        "Gender": "Women",
+        "Bag Size": "Medium",
+        "Strap Type": "Shoulder Strap",
+        "Closure Type": "Clasp",
+        "Pattern": "Solid",
+        "Occasion": "Everyday",
+        "Style": "Minimalist"
+      }
+    },
+    {
+      "key": "beige-embroidered-padlock-tote-bag",
+      "name": "Beige Embossed Padlock Tote Bag",
+      "category": "Bags & Luggage > Handbags",
+      "price": "330.00",
+      "colour": "Beige",
+      "description": "A beige embossed tote with brown leather straps, a gold padlock and top handles. A structured, ladylike bag.",
+      "details": {
+        "Gender": "Women",
+        "Bag Size": "Medium",
+        "Strap Type": "Top Handle",
+        "Closure Type": "Clasp",
+        "Pattern": "Embroidered",
+        "Occasion": "Work/Office",
+        "Style": "Classic"
+      }
+    },
+    {
+      "key": "black-satin-rose-gold-handle-mini-bag",
+      "name": "Black Satin Rose Mini Bag with Gold Handle",
+      "category": "Bags & Luggage > Clutches & Evening Bags",
+      "price": "370.00",
+      "colour": "Black",
+      "description": "A black satin mini bag covered in sculpted roses, with a crystal buckle and a twisted gold handle. Perfect for weddings and dinners.",
+      "details": {
+        "Gender": "Women",
+        "Bag Size": "Mini",
+        "Strap Type": "Top Handle",
+        "Closure Type": "Magnetic Snap",
+        "Pattern": "Solid",
+        "Occasion": "Wedding",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "bronze-croc-embossed-tote-bag",
+      "name": "Bronze Croc-Embossed Tote Bag",
+      "category": "Bags & Luggage > Tote Bags",
+      "price": "380.00",
+      "colour": "Bronze",
+      "description": "A metallic bronze croc-embossed tote with a brown top handle and gold hardware. Rich colour, roomy inside.",
+      "details": {
+        "Gender": "Women",
+        "Bag Size": "Large",
+        "Strap Type": "Top Handle",
+        "Closure Type": "Magnetic Snap",
+        "Pattern": "Snake Print",
+        "Occasion": "Work/Office",
+        "Style": "Quiet Luxury"
+      }
+    },
+    {
+      "key": "royal-blue-tiered-ruffle-chiffon-midi-dress",
+      "name": "Royal Blue Tiered Ruffle Chiffon Midi Dress",
+      "category": "Women's Clothing > Dresses",
+      "price": "330.00",
+      "colour": "Royal Blue",
+      "description": "A royal blue chiffon midi dress with sheer sleeves and layered ruffle tiers at the hem. Flowing and flattering for church and events.",
+      "details": {
+        "Material": "Chiffon",
+        "Pattern": "Solid",
+        "Sleeve Length": "3/4 Sleeve",
+        "Neckline": "Round Neck",
+        "Dress Length": "Midi",
+        "Occasion": "Church",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "black-crop-tee-keyhole-button-skirt-set",
+      "name": "Black Crop Tee & Button Pencil Skirt Set",
+      "category": "Women's Clothing > Co-ord Sets",
+      "price": "380.00",
+      "colour": "Black",
+      "description": "A black fitted tee with a keyhole charm and a matching midi pencil skirt with a gold button slit. Sleek and easy.",
+      "details": {
+        "Pattern": "Solid",
+        "Sleeve Length": "Short Sleeve",
+        "Occasion": "Casual",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "mustard-yellow-crochet-lace-puff-sleeve-blouse",
+      "name": "Mustard Crochet Lace Puff-Sleeve Blouse",
+      "category": "Women's Clothing > Tops & Blouses",
+      "price": "330.00",
+      "colour": "Mustard",
+      "description": "A mustard yellow crochet lace blouse with puff sleeves and a collar. A bright, pretty top for outings.",
+      "details": {
+        "Material": "Lace",
+        "Pattern": "Embroidered",
+        "Sleeve Length": "Short Sleeve",
+        "Sleeve Style": "Puff Sleeve",
+        "Occasion": "Brunch",
+        "Style": "Romantic"
+      }
+    },
+    {
+      "key": "black-rhinestone-monogram-oversized-tee",
+      "name": "Black Rhinestone Monogram Oversized Tee",
+      "category": "Women's Clothing > T-Shirts",
+      "price": "320.00",
+      "colour": "Black",
+      "description": "An oversized black tee with a sparkling rhinestone monogram front and trimmed sleeves. Casual with shine.",
+      "details": {
+        "Pattern": "Letter Print",
+        "Sleeve Length": "Short Sleeve",
+        "Occasion": "Casual",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "emerald-green-pleated-satin-rose-hem-dress",
+      "name": "Emerald Green Pleated Satin Rose-Hem Dress",
+      "category": "Women's Clothing > Dresses",
+      "price": "380.00",
+      "colour": "Emerald",
+      "description": "An emerald pleated satin dress with sheer balloon sleeves and 3D rose flowers along the hem. Made to impress.",
+      "details": {
+        "Material": "Satin",
+        "Pattern": "Solid",
+        "Sleeve Length": "Long Sleeve",
+        "Dress Length": "Knee Length",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "coral-floral-pleated-shirt-dress",
+      "name": "Coral Floral Pleated Shirt Dress",
+      "category": "Women's Clothing > Dresses",
+      "price": "290.00",
+      "colour": "Coral",
+      "description": "A coral floral shirt dress with a collar, button front, cinched waist and pleated skirt. Pretty for brunch and church.",
+      "details": {
+        "Pattern": "Floral",
+        "Sleeve Length": "Short Sleeve",
+        "Dress Length": "Knee Length",
+        "Occasion": "Brunch",
+        "Style": "Romantic"
+      }
+    },
+    {
+      "key": "blush-pink-sequin-flower-tiered-mesh-dress",
+      "name": "Blush Pink Sequin Flower Tiered Mesh Dress",
+      "category": "Women's Clothing > Dresses",
+      "price": "390.00",
+      "colour": "Blush",
+      "description": "A blush pink mesh dress with sequin flowers, sheer sleeves and layered tiers. Soft, sparkly and party-ready.",
+      "details": {
+        "Material": "Mesh",
+        "Pattern": "Sequined",
+        "Sleeve Length": "Short Sleeve",
+        "Neckline": "V-Neck",
+        "Dress Length": "Knee Length",
+        "Occasion": "Party",
+        "Style": "Romantic"
+      }
+    },
+    {
+      "key": "black-linen-look-polo-neck-top",
+      "name": "Black Linen-Look Collared Top",
+      "category": "Women's Clothing > Tops & Blouses",
+      "price": "280.00",
+      "colour": "Black",
+      "description": "A relaxed black linen-look top with a collar and short sleeves. Easy to dress up or down.",
+      "details": {
+        "Material": "Linen",
+        "Pattern": "Solid",
+        "Sleeve Length": "Short Sleeve",
+        "Occasion": "Work/Office",
+        "Style": "Minimalist"
+      }
+    },
+    {
+      "key": "white-watercolor-floral-elastic-hem-shirt",
+      "name": "White Watercolour Floral Shirt",
+      "category": "Women's Clothing > Tops & Blouses",
+      "price": "280.00",
+      "colour": "White",
+      "description": "A white shirt with soft watercolour flowers and an elastic hem. Fresh and feminine.",
+      "details": {
+        "Pattern": "Floral",
+        "Sleeve Length": "Short Sleeve",
+        "Occasion": "Casual",
+        "Style": "Romantic"
+      }
+    },
+    {
+      "key": "yellow-pearl-neck-bow-back-a-line-dress",
+      "name": "Yellow Pearl-Neck Bow-Back A-Line Dress",
+      "category": "Women's Clothing > Dresses",
+      "price": "310.00",
+      "colour": "Yellow",
+      "description": "A sunny yellow A-line dress with a pearl-trimmed neckline and a bow at the back. Bright and joyful.",
+      "details": {
+        "Pattern": "Solid",
+        "Sleeve Length": "Sleeveless",
+        "Neckline": "Scoop Neck",
+        "Dress Length": "Knee Length",
+        "Fit": "A-Line",
+        "Occasion": "Party",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "blue-denim-rhinestone-logo-pull-on-shorts",
+      "name": "Denim Rhinestone Logo Pull-On Shorts",
+      "category": "Women's Clothing > Trousers & Pants",
+      "price": "370.00",
+      "colour": "Denim Blue",
+      "description": "Mid-blue denim shorts with an elastic waist and a rhinestone logo on the leg. Comfortable with a bit of sparkle.",
+      "details": {
+        "Material": "Denim",
+        "Pattern": "Letter Print",
+        "Occasion": "Casual",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "color-block-batik-print-shift-dress",
+      "name": "Colour-Block Batik Print Shift Dress",
+      "category": "Women's Clothing > Dresses",
+      "price": "340.00",
+      "colour": "Multicolor",
+      "description": "A bold shift dress in red, yellow, navy and black-and-white batik print blocks. Joyful, relaxed and full of colour.",
+      "details": {
+        "Pattern": "Batik Print",
+        "Sleeve Length": "Short Sleeve",
+        "Neckline": "V-Neck",
+        "Dress Length": "Knee Length",
+        "Occasion": "Casual",
+        "Style": "Afrocentric"
+      }
+    },
+    {
+      "key": "rust-orange-embellished-tiered-shirt-dress",
+      "name": "Rust Orange Embellished Tiered Shirt Dress",
+      "category": "Women's Clothing > Dresses",
+      "price": "260.00",
+      "colour": "Rust",
+      "description": "A rust orange shirt dress with an embellished yoke, puff sleeves and a tiered skirt. Warm and graceful.",
+      "details": {
+        "Pattern": "Embroidered",
+        "Sleeve Length": "Short Sleeve",
+        "Sleeve Style": "Puff Sleeve",
+        "Dress Length": "Midi",
+        "Occasion": "Church",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "beige-plaid-color-block-shirt-dress",
+      "name": "Beige Plaid Colour-Block Shirt Dress",
+      "category": "Women's Clothing > Dresses",
+      "price": "260.00",
+      "colour": "Beige",
+      "description": "A beige shirt dress with a contrast plaid panel and a chest pocket. Smart for work and outings.",
+      "details": {
+        "Pattern": "Plaid/Check",
+        "Sleeve Length": "Short Sleeve",
+        "Dress Length": "Knee Length",
+        "Occasion": "Work/Office",
+        "Style": "Classic"
+      }
+    },
+    {
+      "key": "green-striped-v-neck-kaftan-dress",
+      "name": "Green Striped V-Neck Kaftan Dress",
+      "category": "Women's Clothing > Dresses",
+      "price": "300.00",
+      "colour": "Green",
+      "description": "A relaxed kaftan dress in bold green, red, yellow and blue stripes with a V-neck. Breezy and colourful.",
+      "details": {
+        "Pattern": "Striped",
+        "Sleeve Length": "Short Sleeve",
+        "Neckline": "V-Neck",
+        "Dress Length": "Knee Length",
+        "Occasion": "Casual",
+        "Style": "Afrocentric"
+      }
+    },
+    {
+      "key": "pearl-and-gold-bead-cluster-statement-necklace",
+      "name": "Pearl & Gold Bead Cluster Statement Necklace",
+      "category": "Jewelry & Watches > Necklaces",
+      "price": "250.00",
+      "colour": "Gold",
+      "description": "A chunky statement necklace of pearls and polished gold beads. Instant glamour with any neckline.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Ball / Bead",
+        "Gemstone / Stone": "Pearl",
+        "Occasion": "Party",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "gold-snake-chain-necklace-rectangle-earring-set",
+      "name": "Gold Snake Chain Necklace & Bar Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "280.00",
+      "colour": "Gold",
+      "description": "A sleek gold snake chain necklace with matching rectangle bar earrings. Simple, shiny and elegant.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Snake",
+        "Occasion": "Party",
+        "Style": "Minimalist"
+      }
+    },
+    {
+      "key": "crystal-pave-disc-layered-chain-necklace-earring-set",
+      "name": "Crystal Pavé Disc Layered Necklace & Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "310.00",
+      "colour": "Gold",
+      "description": "Layered gold chains with a crystal pavé disc pendant and matching stud earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cuban",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "gold-fluted-horseshoe-pendant-sunburst-earring-set",
+      "name": "Gold Horseshoe Pendant & Sunburst Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "350.00",
+      "colour": "Gold",
+      "description": "A gold fluted horseshoe pendant on a fine chain with matching sunburst earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cable",
+        "Occasion": "Party",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "baguette-crystal-choker-long-necklace-drop-earring-set",
+      "name": "Baguette Crystal Choker, Long Necklace & Drop Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "310.00",
+      "colour": "Gold",
+      "description": "A sparkling baguette crystal choker, a long layered necklace and drop earrings. A full bridal-worthy set.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Tennis",
+        "Gemstone / Stone": "Cubic Zirconia",
+        "Occasion": "Wedding",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "infinity-crystal-cuban-chain-necklace-earring-set",
+      "name": "Crystal Infinity Cuban Chain Necklace & Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "360.00",
+      "colour": "Gold",
+      "description": "A gold Cuban chain with a crystal infinity pendant and matching earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cuban",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "crystal-block-letter-cuban-chain-necklace-earring-set",
+      "name": "Crystal Block Letter Cuban Chain Necklace & Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "270.00",
+      "colour": "Gold",
+      "description": "Layered gold Cuban chains with crystal block-letter pendants and matching earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cuban",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "crystal-cd-link-cuban-chain-necklace-earring-set",
+      "name": "Crystal Logo Link Cuban Chain Necklace & Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "340.00",
+      "colour": "Gold",
+      "description": "A gold Cuban chain with a crystal-set logo link and matching stud earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cuban",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "crystal-pave-block-double-chain-necklace-earring-set",
+      "name": "Crystal Pavé Block Double Chain Necklace & Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "370.00",
+      "colour": "Gold",
+      "description": "Two gold chains with crystal pavé block charms and matching drop earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cuban",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "pearl-choker-baguette-crystal-pendant-layered-set",
+      "name": "Pearl Choker & Baguette Crystal Pendant Layered Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "290.00",
+      "colour": "Gold",
+      "description": "A pearl choker layered with a crystal chain and a large baguette crystal pendant. Made for weddings and big nights.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Tennis",
+        "Gemstone / Stone": "Pearl",
+        "Occasion": "Wedding",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "gold-script-name-oval-pendant-necklace",
+      "name": "Gold Script Name Oval Pendant Necklace",
+      "category": "Jewelry & Watches > Necklaces",
+      "price": "300.00",
+      "colour": "Gold",
+      "description": "A dainty gold necklace with a script name inside an oval frame. A personal everyday piece.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cable",
+        "Occasion": "Everyday",
+        "Style": "Minimalist"
+      }
+    },
+    {
+      "key": "gold-ball-pendant-layered-chain-drop-earring-set",
+      "name": "Gold Ball Pendant Layered Chain & Drop Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "400.00",
+      "colour": "Gold",
+      "description": "Layered gold chains with a polished ball pendant and matching ball drop earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Snake",
+        "Occasion": "Party",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "gold-cutout-oval-pendant-diamond-link-necklace-set",
+      "name": "Gold Cutout Oval Pendant & Diamond-Link Necklace Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "330.00",
+      "colour": "Gold",
+      "description": "A bold gold cutout oval pendant on a diamond-link chain, with matching earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cable",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "gold-oval-link-chain-crystal-pendant-earring-set",
+      "name": "Gold Oval Link Chain & Crystal Pendant Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "280.00",
+      "colour": "Gold",
+      "description": "A gold oval-link chain with a crystal-trimmed pendant and matching earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cable",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "crystal-octagon-orange-stone-cuban-chain-necklace-set",
+      "name": "Crystal Octagon Orange Stone Cuban Chain Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "310.00",
+      "colour": "Gold",
+      "description": "A gold Cuban chain with a crystal octagon pendant set with an orange stone, plus matching earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cuban",
+        "Gemstone / Stone": "Crystal",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "crystal-horseshoe-buckle-cuban-chain-necklace-set",
+      "name": "Crystal Horseshoe Buckle Cuban Chain Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "330.00",
+      "colour": "Gold",
+      "description": "A gold Cuban chain with a crystal horseshoe buckle pendant and matching earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cuban",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "gold-mesh-chain-baguette-crystal-v-necklace",
+      "name": "Gold Mesh Chain Baguette Crystal V Necklace",
+      "category": "Jewelry & Watches > Necklaces",
+      "price": "370.00",
+      "colour": "Gold",
+      "description": "A gold mesh chain necklace edged with baguette crystals in a flattering V shape.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Herringbone",
+        "Gemstone / Stone": "Cubic Zirconia",
+        "Occasion": "Wedding",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "gold-coin-and-crystal-star-layered-pendant-necklace",
+      "name": "Gold Coin & Crystal Star Layered Necklace",
+      "category": "Jewelry & Watches > Necklaces",
+      "price": "300.00",
+      "colour": "Gold",
+      "description": "Layered gold chains with a coin pendant and a crystal star. Easy everyday sparkle.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cable",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Everyday",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "gold-puffy-heart-pendant-rope-chain-necklace",
+      "name": "Gold Puffy Heart Pendant Rope Chain Necklace",
+      "category": "Jewelry & Watches > Necklaces",
+      "price": "260.00",
+      "colour": "Gold",
+      "description": "A gold rope chain with a puffy heart pendant. Sweet and bold at once.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Rope",
+        "Occasion": "Date Night",
+        "Style": "Romantic"
+      }
+    },
+    {
+      "key": "silver-bubble-letter-h-choker-baguette-necklace-earring-set",
+      "name": "Silver Bubble Letter Choker & Baguette Necklace Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "290.00",
+      "colour": "Silver",
+      "description": "A silver crystal choker with a bubble letter H, a long baguette necklace and matching earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Silver-Plated",
+        "Chain Style": "Tennis",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "gold-square-halo-crystal-box-chain-necklace-earring-set",
+      "name": "Gold Square Halo Crystal Box Chain Necklace & Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "360.00",
+      "colour": "Gold",
+      "description": "A gold box chain with a square halo crystal pendant and matching stud earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Box",
+        "Gemstone / Stone": "Cubic Zirconia",
+        "Occasion": "Party",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "gold-oval-link-chain-cube-drop-earring-set",
+      "name": "Gold Oval Link Chain & Cube Drop Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "360.00",
+      "colour": "Gold",
+      "description": "A gold oval-link chain necklace with modern cube drop earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Paperclip",
+        "Occasion": "Everyday",
+        "Style": "Minimalist"
+      }
+    },
+    {
+      "key": "gold-pave-dome-pendant-cuban-chain-teardrop-earring-set",
+      "name": "Gold Pavé Dome Pendant Cuban Chain & Teardrop Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "390.00",
+      "colour": "Gold",
+      "description": "A gold Cuban chain with a sparkling pavé dome pendant and teardrop earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cuban",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "gold-pebble-pendant-layered-chain-necklace",
+      "name": "Gold Pebble Pendant Layered Chain Necklace",
+      "category": "Jewelry & Watches > Necklaces",
+      "price": "290.00",
+      "colour": "Gold",
+      "description": "Layered gold chains with a smooth organic pebble pendant. Modern and understated.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Snake",
+        "Occasion": "Everyday",
+        "Style": "Minimalist"
+      }
+    },
+    {
+      "key": "gold-script-oval-rope-frame-name-necklace",
+      "name": "Gold Script Name Rope-Frame Necklace",
+      "category": "Jewelry & Watches > Necklaces",
+      "price": "340.00",
+      "colour": "Gold",
+      "description": "A gold necklace with a bold script name inside a rope-textured oval frame.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cable",
+        "Occasion": "Everyday",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "gold-crystal-oval-logo-station-necklace-earring-set",
+      "name": "Gold Crystal Oval Station Necklace & Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "310.00",
+      "colour": "Gold",
+      "description": "A fine gold chain with crystal oval stations and matching earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cable",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "gold-layered-bar-and-bead-chain-necklace",
+      "name": "Gold Layered Bar & Bead Chain Necklace",
+      "category": "Jewelry & Watches > Necklaces",
+      "price": "330.00",
+      "colour": "Gold",
+      "description": "Delicate layered gold chains with bars and beads. Perfect for everyday stacking.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Ball / Bead",
+        "Occasion": "Everyday",
+        "Style": "Minimalist"
+      }
+    },
+    {
+      "key": "gold-crystal-disc-fluted-edge-cuban-chain-set",
+      "name": "Gold Crystal Disc Fluted-Edge Cuban Chain Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "390.00",
+      "colour": "Gold",
+      "description": "A gold Cuban chain with fluted-edge crystal discs, layered with a choker, plus matching earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cuban",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "gold-block-letter-b-paperclip-chain-necklace-earring-set",
+      "name": "Gold Block Letter B Paperclip Chain Necklace & Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "350.00",
+      "colour": "Gold",
+      "description": "A gold paperclip chain with a block letter B pendant and matching earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Paperclip",
+        "Occasion": "Party",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "pearl-and-gold-bead-twisted-statement-necklace",
+      "name": "Pearl & Gold Bead Twisted Statement Necklace",
+      "category": "Jewelry & Watches > Necklaces",
+      "price": "350.00",
+      "colour": "Gold",
+      "description": "A twisted multi-strand necklace of pearls and gold beads. A statement for weddings and parties.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Ball / Bead",
+        "Gemstone / Stone": "Pearl",
+        "Occasion": "Wedding",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "crystal-double-loop-cuban-chain-necklace-earring-set",
+      "name": "Crystal Double-Loop Cuban Chain Necklace & Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "260.00",
+      "colour": "Gold",
+      "description": "A gold Cuban chain with a crystal double-loop pendant and matching earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cuban",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Trendy"
+      }
+    }
+  ]
+}
