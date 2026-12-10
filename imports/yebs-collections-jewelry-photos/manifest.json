@@ -1,0 +1,122 @@
+{
+  "store_slug": "yebs-collections",
+  "defaults": {
+    "sizes": [],
+    "stock": 5,
+    "condition": "new"
+  },
+  "products": [
+    {
+      "key": "infinity-crystal-cuban-chain-necklace-earring-set",
+      "name": "Crystal Infinity Cuban Chain Necklace & Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "360.00",
+      "colour": "Gold",
+      "description": "A gold Cuban chain with a crystal infinity pendant and matching earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cuban",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "pearl-choker-baguette-crystal-pendant-layered-set",
+      "name": "Pearl Choker & Baguette Crystal Pendant Layered Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "290.00",
+      "colour": "Gold",
+      "description": "A pearl choker layered with a crystal chain and a large baguette crystal pendant. Made for weddings and big nights.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Tennis",
+        "Gemstone / Stone": "Pearl",
+        "Occasion": "Wedding",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "crystal-octagon-orange-stone-cuban-chain-necklace-set",
+      "name": "Crystal Octagon Orange Stone Cuban Chain Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "310.00",
+      "colour": "Gold",
+      "description": "A gold Cuban chain with a crystal octagon pendant set with an orange stone, plus matching earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cuban",
+        "Gemstone / Stone": "Crystal",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "silver-bubble-letter-h-choker-baguette-necklace-earring-set",
+      "name": "Silver Bubble Letter Choker & Baguette Necklace Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "290.00",
+      "colour": "Silver",
+      "description": "A silver crystal choker with a bubble letter H, a long baguette necklace and matching earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Silver-Plated",
+        "Chain Style": "Tennis",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "gold-square-halo-crystal-box-chain-necklace-earring-set",
+      "name": "Gold Square Halo Crystal Box Chain Necklace & Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "360.00",
+      "colour": "Gold",
+      "description": "A gold box chain with a square halo crystal pendant and matching stud earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Box",
+        "Gemstone / Stone": "Cubic Zirconia",
+        "Occasion": "Party",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "gold-pave-dome-pendant-cuban-chain-teardrop-earring-set",
+      "name": "Gold Pavé Dome Pendant Cuban Chain & Teardrop Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "390.00",
+      "colour": "Gold",
+      "description": "A gold Cuban chain with a sparkling pavé dome pendant and teardrop earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cuban",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "gold-crystal-disc-fluted-edge-cuban-chain-set",
+      "name": "Gold Crystal Disc Fluted-Edge Cuban Chain Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "390.00",
+      "colour": "Gold",
+      "description": "A gold Cuban chain with fluted-edge crystal discs, layered with a choker, plus matching earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cuban",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    }
+  ]
+}
