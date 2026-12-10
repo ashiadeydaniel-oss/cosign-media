@@ -1,0 +1,260 @@
+{
+  "store_slug": "yebs-collections",
+  "defaults": {
+    "sizes": [],
+    "stock": 5,
+    "condition": "new"
+  },
+  "products": [
+    {
+      "key": "pearl-and-gold-bead-cluster-statement-necklace",
+      "name": "Pearl & Gold Bead Cluster Statement Necklace",
+      "category": "Jewelry & Watches > Necklaces",
+      "price": "250.00",
+      "colour": "Gold",
+      "description": "A chunky statement necklace of pearls and polished gold beads. Instant glamour with any neckline.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Ball / Bead",
+        "Gemstone / Stone": "Pearl",
+        "Occasion": "Party",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "gold-snake-chain-necklace-rectangle-earring-set",
+      "name": "Gold Snake Chain Necklace & Bar Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "280.00",
+      "colour": "Gold",
+      "description": "A sleek gold snake chain necklace with matching rectangle bar earrings. Simple, shiny and elegant.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Snake",
+        "Occasion": "Party",
+        "Style": "Minimalist"
+      }
+    },
+    {
+      "key": "gold-fluted-horseshoe-pendant-sunburst-earring-set",
+      "name": "Gold Horseshoe Pendant & Sunburst Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "350.00",
+      "colour": "Gold",
+      "description": "A gold fluted horseshoe pendant on a fine chain with matching sunburst earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cable",
+        "Occasion": "Party",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "infinity-crystal-cuban-chain-necklace-earring-set",
+      "name": "Crystal Infinity Cuban Chain Necklace, Bracelet & Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "360.00",
+      "colour": "Gold",
+      "description": "A gold Cuban chain necklace with a crystal infinity pendant, a matching bracelet and earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cuban",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "pearl-choker-baguette-crystal-pendant-layered-set",
+      "name": "Baguette Crystal Necklace & Pearl Bracelet Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "290.00",
+      "colour": "Gold",
+      "description": "A crystal chain necklace with a large baguette crystal pendant, a pearl bracelet and pearl drop earrings. Made for weddings and big nights.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Tennis",
+        "Gemstone / Stone": "Pearl",
+        "Occasion": "Wedding",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "gold-script-name-oval-pendant-necklace",
+      "name": "Gold Script Name Oval Pendant Necklace",
+      "category": "Jewelry & Watches > Necklaces",
+      "price": "300.00",
+      "colour": "Gold",
+      "description": "A dainty gold necklace with a script name inside an oval frame. A personal everyday piece.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cable",
+        "Occasion": "Everyday",
+        "Style": "Minimalist"
+      }
+    },
+    {
+      "key": "gold-cutout-oval-pendant-diamond-link-necklace-set",
+      "name": "Gold Cutout Oval Pendant & Diamond-Link Necklace Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "330.00",
+      "colour": "Gold",
+      "description": "A bold gold cutout oval pendant on a diamond-link chain, with matching earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cable",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "crystal-octagon-orange-stone-cuban-chain-necklace-set",
+      "name": "Crystal Octagon Orange Stone Cuban Chain, Bracelet & Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "310.00",
+      "colour": "Gold",
+      "description": "A gold Cuban chain with a crystal octagon pendant set with an orange stone, plus a matching bracelet and earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cuban",
+        "Gemstone / Stone": "Crystal",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "gold-mesh-chain-baguette-crystal-v-necklace",
+      "name": "Gold Mesh Chain Baguette Crystal V Necklace",
+      "category": "Jewelry & Watches > Necklaces",
+      "price": "370.00",
+      "colour": "Gold",
+      "description": "A gold mesh chain necklace edged with baguette crystals in a flattering V shape.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Herringbone",
+        "Gemstone / Stone": "Cubic Zirconia",
+        "Occasion": "Wedding",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "silver-bubble-letter-h-choker-baguette-necklace-earring-set",
+      "name": "Silver Bubble Letter H Necklace, Bracelet & Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "290.00",
+      "colour": "Silver",
+      "description": "A long silver baguette necklace with a bubble letter H, a matching bracelet and earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Silver-Plated",
+        "Chain Style": "Tennis",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "gold-square-halo-crystal-box-chain-necklace-earring-set",
+      "name": "Gold Square Halo Crystal Necklace, Bracelet & Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "360.00",
+      "colour": "Gold",
+      "description": "A gold box chain with a square halo crystal pendant, a matching bracelet and stud earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Box",
+        "Gemstone / Stone": "Cubic Zirconia",
+        "Occasion": "Party",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "gold-oval-link-chain-cube-drop-earring-set",
+      "name": "Gold Oval Link Chain & Cube Drop Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "360.00",
+      "colour": "Gold",
+      "description": "A gold oval-link chain necklace with modern cube drop earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Paperclip",
+        "Occasion": "Everyday",
+        "Style": "Minimalist"
+      }
+    },
+    {
+      "key": "gold-pave-dome-pendant-cuban-chain-teardrop-earring-set",
+      "name": "Gold Pavé Dome Cuban Chain, Bracelet & Teardrop Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "390.00",
+      "colour": "Gold",
+      "description": "A gold Cuban chain with a sparkling pavé dome pendant, a matching bracelet and teardrop earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cuban",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "gold-script-oval-rope-frame-name-necklace",
+      "name": "Gold Script Name Rope-Frame Necklace",
+      "category": "Jewelry & Watches > Necklaces",
+      "price": "340.00",
+      "colour": "Gold",
+      "description": "A gold necklace with a bold script name inside a rope-textured oval frame.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cable",
+        "Occasion": "Everyday",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "gold-crystal-disc-fluted-edge-cuban-chain-set",
+      "name": "Gold Crystal Disc Cuban Chain, Bracelet & Earring Set",
+      "category": "Jewelry & Watches > Jewelry Sets",
+      "price": "390.00",
+      "colour": "Gold",
+      "description": "A gold Cuban chain with fluted-edge crystal discs, plus a matching bracelet and earrings.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Cuban",
+        "Gemstone / Stone": "Rhinestone",
+        "Occasion": "Party",
+        "Style": "Glamorous"
+      }
+    },
+    {
+      "key": "pearl-and-gold-bead-twisted-statement-necklace",
+      "name": "Pearl & Gold Bead Twisted Statement Necklace",
+      "category": "Jewelry & Watches > Necklaces",
+      "price": "350.00",
+      "colour": "Gold",
+      "description": "A twisted multi-strand necklace of pearls and gold beads. A statement for weddings and parties.",
+      "details": {
+        "Gender": "Women",
+        "Metal Type": "Gold-Plated",
+        "Chain Style": "Ball / Bead",
+        "Gemstone / Stone": "Pearl",
+        "Occasion": "Wedding",
+        "Style": "Elegant"
+      }
+    }
+  ]
+}
