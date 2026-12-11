@@ -1,0 +1,141 @@
+{
+  "store_slug": "bestchoice-klosette",
+  "defaults": {
+    "sizes": [],
+    "stock": 6,
+    "condition": "new"
+  },
+  "products": [
+    {
+      "key": "navy-ribbed-knit-polo-bodycon-dress",
+      "name": "Navy Ribbed Knit Polo Bodycon Dress",
+      "category": "Women's Clothing > Dresses",
+      "price": "350.00",
+      "colour": "Navy",
+      "description": "A navy ribbed knit dress with a soft polo collar, a short button placket and short sleeves. The stretchy rib hugs the body from bust to hip and runs down to a fitted midi length. Polished enough for work, easy enough for a weekend out.",
+      "details": {
+        "Pattern": "Solid",
+        "Sleeve Length": "Short Sleeve",
+        "Neckline": "Collared",
+        "Dress Length": "Midi",
+        "Fit": "Bodycon",
+        "Material": "Knit",
+        "Occasion": "Work/Office",
+        "Style": "Classic"
+      }
+    },
+    {
+      "key": "white-textured-shirt-and-shorts-set",
+      "name": "White Textured Shirt and Shorts Set",
+      "category": "Women's Clothing > Co-ord Sets",
+      "price": "350.00",
+      "colour": "White",
+      "description": "A white two-piece in a textured, airy weave: a relaxed short-sleeve shirt with a notched collar and button front, paired with matching shorts and a tie belt to cinch the waist. Cool and put-together for brunch, holidays and hot afternoons.",
+      "details": {
+        "Pattern": "Solid",
+        "Sleeve Length": "Short Sleeve",
+        "Neckline": "Collared",
+        "Occasion": "Casual",
+        "Style": "Trendy"
+      }
+    },
+    {
+      "key": "peach-chevron-print-belted-maxi-shirt-dress",
+      "name": "Peach Chevron Print Belted Maxi Shirt Dress",
+      "category": "Women's Clothing > Dresses",
+      "price": "350.00",
+      "colour": "Multicolor",
+      "description": "A flowing chiffon shirt dress in a peach and lilac chevron print, with a collar, a button front and long sleeves. A printed scarf sash ties at the waist, and the skirt falls to the ankle with a soft peach band at the hem. Graceful for church, weddings and special lunches.",
+      "details": {
+        "Pattern": "Graphic Print",
+        "Sleeve Length": "Long Sleeve",
+        "Neckline": "Collared",
+        "Dress Length": "Maxi",
+        "Occasion": "Brunch",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "white-sheer-flower-applique-tiered-dress",
+      "name": "White Sheer Flower Appliqué Tiered Dress",
+      "category": "Women's Clothing > Dresses",
+      "price": "350.00",
+      "colour": "White",
+      "description": "A dreamy white dress in sheer, crinkled chiffon over a matching cami slip. Long sheer sleeves, a row of tiny covered buttons down the front, and 3D flower appliqués scattered over the bodice, sleeves and waist. The tiered skirt floats past the knee. Made for white parties, bridal showers and photoshoots.",
+      "details": {
+        "Pattern": "Solid",
+        "Sleeve Length": "Long Sleeve",
+        "Dress Length": "Midi",
+        "Occasion": "Party",
+        "Style": "Romantic"
+      }
+    },
+    {
+      "key": "white-floral-lace-belted-maxi-dress",
+      "name": "White Floral Lace Belted Maxi Dress",
+      "category": "Women's Clothing > Dresses",
+      "price": "350.00",
+      "colour": "White",
+      "description": "A white lace maxi dress printed with soft blue, pink and green flowers. It has a V-neck, long sheer sleeves and a matching tie belt at the waist, and the full skirt flows down to the ankle. Fresh and feminine for brunch, church and garden events.",
+      "details": {
+        "Pattern": "Floral",
+        "Sleeve Length": "Long Sleeve",
+        "Neckline": "V-Neck",
+        "Dress Length": "Maxi",
+        "Occasion": "Brunch",
+        "Style": "Romantic"
+      }
+    },
+    {
+      "key": "white-lace-trim-tie-neck-maxi-dress",
+      "name": "White Lace Trim Tie Neck Maxi Dress",
+      "category": "Women's Clothing > Dresses",
+      "price": "350.00",
+      "colour": "White",
+      "description": "A light white maxi with a tie-front V-neck finished with tassels, sheer long sleeves that open into lace-trimmed bell cuffs, and a band of lace at the waist. The full, airy skirt ends in a lace hem. Soft and breezy for white occasions, church and holidays.",
+      "details": {
+        "Pattern": "Solid",
+        "Sleeve Length": "Long Sleeve",
+        "Sleeve Style": "Bell Sleeve",
+        "Neckline": "V-Neck",
+        "Dress Length": "Maxi",
+        "Occasion": "Casual",
+        "Style": "Romantic"
+      }
+    },
+    {
+      "key": "white-embellished-knit-pleated-midi-dress",
+      "name": "White Embellished Knit Pleated Midi Dress",
+      "category": "Women's Clothing > Dresses",
+      "price": "350.00",
+      "colour": "White",
+      "description": "A white knit dress with a sleeveless, round-neck bodice dotted with little pearl and crystal studs. It's fitted through the waist, then drops into a fine pleated knit skirt that swings to midi length. Clean and classy for dinners, parties and celebrations.",
+      "details": {
+        "Pattern": "Solid",
+        "Sleeve Length": "Sleeveless",
+        "Neckline": "Round Neck",
+        "Dress Length": "Midi",
+        "Material": "Knit",
+        "Occasion": "Party",
+        "Style": "Elegant"
+      }
+    },
+    {
+      "key": "sheer-floral-pom-pom-trim-midi-dress",
+      "name": "Sheer Floral Pom-Pom Trim Dress",
+      "category": "Women's Clothing > Dresses",
+      "price": "350.00",
+      "colour": "Multicolor",
+      "description": "A soft floral print dress in light, sheer layers, with a high button neck, long full sleeves and tiny pom-pom trims along the seams. A fitted waist flows into a full skirt. Romantic and feminine for brunch, church and garden parties.",
+      "details": {
+        "Pattern": "Floral",
+        "Sleeve Length": "Long Sleeve",
+        "Sleeve Style": "Bishop Sleeve",
+        "Neckline": "Mock Neck",
+        "Dress Length": "Knee Length",
+        "Occasion": "Brunch",
+        "Style": "Romantic"
+      }
+    }
+  ]
+}
